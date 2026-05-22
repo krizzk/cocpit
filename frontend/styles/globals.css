@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  @apply m-0 p-0 box-border;
+}
+
+html {
+  @apply scroll-smooth;
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply min-h-screen bg-omni-off-white text-omni-gray-900 antialiased;
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+  font-feature-settings: "kern" 1;
+}
+
+::selection {
+  @apply bg-omni-orange/90 text-white;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  @apply w-2;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-omni-gray-100;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-omni-gray-400 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-omni-gray-700;
+}
